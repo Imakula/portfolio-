@@ -557,3 +557,177 @@ textarea {
     }
 }
 
+
+
+/* ==========================================================================
+   CV + CONNECT — final mobile layout refinements
+   ========================================================================== */
+@media (max-width: 900px) {
+    .cv-panel {
+        grid-template-columns: minmax(0, 1fr);
+        align-items: start;
+    }
+
+    .cv-info,
+    .cv-preview-card,
+    .contact-details,
+    .contact-form {
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    .cv-preview-card {
+        min-height: 0;
+    }
+
+    .cv-preview-body {
+        min-height: 220px;
+        width: 100%;
+        min-width: 0;
+        overflow: hidden;
+    }
+
+    .cv-embed {
+        display: block;
+        width: 100%;
+        min-height: 220px;
+        height: 260px;
+        border: 0;
+    }
+
+    .cv-fallback {
+        box-sizing: border-box;
+        min-height: 220px;
+        padding: 24px 16px;
+        overflow-wrap: anywhere;
+    }
+
+    .cv-note,
+    .cv-note code {
+        overflow-wrap: anywhere;
+        word-break: break-word;
+    }
+
+    .contact-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 640px) {
+    .cv-panel {
+        gap: 22px;
+        padding: 22px 18px;
+    }
+
+    .cv-summary {
+        line-height: 1.75;
+        margin-block: 14px 20px;
+    }
+
+    .cv-actions {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 10px;
+        width: 100%;
+    }
+
+    .cv-actions .btn {
+        box-sizing: border-box;
+        width: 100%;
+        min-width: 0;
+        justify-content: center;
+        white-space: normal;
+        text-align: center;
+    }
+
+    .cv-preview-header {
+        min-width: 0;
+        padding: 10px 12px;
+    }
+
+    .preview-filename {
+        min-width: 0;
+        overflow-wrap: anywhere;
+        word-break: break-word;
+        font-size: 0.7rem;
+    }
+
+    .cv-preview-body {
+        min-height: 190px;
+    }
+
+    .cv-embed {
+        min-height: 190px;
+        height: 220px;
+    }
+
+    .cv-fallback {
+        min-height: 190px;
+        gap: 10px;
+        padding: 20px 14px;
+    }
+
+    .contact-grid {
+        gap: 18px;
+    }
+
+    .contact-link-item {
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+        gap: 5px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .contact-link-item .link-platform,
+    .contact-link-item .link-handle {
+        width: 100%;
+        min-width: 0;
+        overflow-wrap: anywhere;
+        word-break: break-word;
+    }
+
+    .contact-email-link {
+        max-width: 100%;
+        overflow-wrap: anywhere;
+        word-break: break-word;
+    }
+
+    .copy-feedback {
+        margin: 8px 0 0;
+    }
+
+    .form-actions-row {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 10px;
+    }
+
+    .form-actions-row .btn {
+        width: 100%;
+        min-width: 0;
+        white-space: normal;
+    }
+}
+
+@media (max-width: 380px) {
+    .cv-panel {
+        padding: 18px 14px;
+    }
+
+    .cv-preview-body,
+    .cv-fallback {
+        min-height: 170px;
+    }
+
+    .cv-embed {
+        min-height: 170px;
+        height: 190px;
+    }
+
+    .preview-filename {
+        font-size: 0.65rem;
+    }
+}
