@@ -1638,3 +1638,49 @@ textarea {
                 0 1px 5px color-mix(in srgb, var(--accent-violet) 42%, transparent);
     transition: background 220ms ease, box-shadow 220ms ease;
 }
+
+
+/* CV / Resume: adapt the complete section accents to the selected theme. */
+.cv-panel {
+    background: linear-gradient(135deg,
+        color-mix(in srgb, var(--bg-surface) 94%, var(--accent-cyan) 6%),
+        color-mix(in srgb, var(--bg-surface) 96%, var(--accent-violet) 4%)) !important;
+    border-color: color-mix(in srgb, var(--accent-cyan) 38%, var(--border-subtle)) !important;
+    box-shadow: var(--shadow-soft), 0 0 26px color-mix(in srgb, var(--accent-cyan) 9%, transparent);
+    transition: background 220ms ease, border-color 220ms ease, box-shadow 220ms ease;
+}
+
+.cv-section .section-index,
+.cv-section .cv-note code,
+.cv-section .cv-fallback .inline-link {
+    color: var(--accent-cyan) !important;
+}
+
+.cv-section .cv-preview-card {
+    background: color-mix(in srgb, var(--bg-elevated) 94%, var(--accent-violet) 6%) !important;
+    border-color: color-mix(in srgb, var(--accent-violet) 34%, var(--border-subtle)) !important;
+    box-shadow: 0 10px 30px color-mix(in srgb, var(--accent-violet) 10%, transparent);
+}
+
+.cv-section .cv-preview-header {
+    background: color-mix(in srgb, var(--bg-surface) 90%, var(--accent-cyan) 10%) !important;
+    border-bottom-color: color-mix(in srgb, var(--accent-cyan) 28%, var(--border-subtle)) !important;
+}
+
+.cv-section .cv-preview-header .preview-dot:nth-child(1) { background: var(--accent-cyan); opacity: .95; }
+.cv-section .cv-preview-header .preview-dot:nth-child(2) { background: var(--accent-violet); opacity: .95; }
+.cv-section .cv-preview-header .preview-dot:nth-child(3) { background: var(--accent-blue); opacity: .95; }
+
+.cv-section .cv-actions .btn-primary {
+    background: linear-gradient(135deg, var(--accent-cyan), var(--accent-violet), var(--accent-blue)) !important;
+    box-shadow: 0 8px 24px color-mix(in srgb, var(--accent-cyan) 20%, transparent) !important;
+}
+
+.cv-section .cv-actions .btn-secondary {
+    border-color: color-mix(in srgb, var(--accent-cyan) 36%, var(--border-subtle)) !important;
+}
+.cv-section .cv-actions .btn-secondary:hover {
+    color: var(--accent-cyan) !important;
+    border-color: var(--accent-cyan) !important;
+    box-shadow: var(--glow-cyan) !important;
+}
