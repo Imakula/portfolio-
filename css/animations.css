@@ -890,3 +890,73 @@ html.intro-already-seen .site-preloader {
 .contact-details.reveal-item {
     overflow: visible;
 }
+
+
+/* Unified loading palette: blend the signature colours from every theme mode. */
+.site-preloader::before {
+    background:
+        radial-gradient(ellipse at 31% 22%, rgba(255,255,255,.98) 0 4%, rgba(255,255,255,.62) 9%, transparent 24%),
+        radial-gradient(circle at 35% 30%,
+            #67e8f9 0%,
+            #22d3ee 12%,
+            #2dd4bf 24%,
+            #3b82f6 38%,
+            #1d4ed8 49%,
+            #8b5cf6 62%,
+            #c084fc 73%,
+            #fb7185 84%,
+            #f472b6 92%,
+            var(--bg-base) 100%);
+    box-shadow:
+        inset -7px -10px 18px rgba(30,64,175,.22),
+        inset 5px 5px 14px rgba(255,255,255,.32),
+        0 0 34px rgba(34,211,238,.42),
+        0 0 68px rgba(59,130,246,.3),
+        0 0 100px rgba(192,132,252,.22);
+}
+
+.preloader-ring {
+    background: conic-gradient(
+        from 0deg,
+        #67e8f9 0%,
+        #22d3ee 12%,
+        #2dd4bf 24%,
+        #3b82f6 38%,
+        #1d4ed8 49%,
+        #8b5cf6 62%,
+        #c084fc 73%,
+        #fb7185 84%,
+        #f472b6 92%,
+        #fbbf24 97%,
+        #67e8f9 100%
+    );
+    box-shadow:
+        0 0 24px rgba(34,211,238,.2),
+        0 0 42px rgba(59,130,246,.16),
+        0 0 60px rgba(192,132,252,.14);
+}
+
+.preloader-bar-fill {
+    background: linear-gradient(
+        90deg,
+        #67e8f9 0%,
+        #22d3ee 12%,
+        #2dd4bf 24%,
+        #3b82f6 38%,
+        #1d4ed8 49%,
+        #8b5cf6 62%,
+        #c084fc 73%,
+        #fb7185 84%,
+        #f472b6 92%,
+        #fbbf24 100%
+    );
+    box-shadow: 0 0 14px rgba(139,92,246,.4);
+}
+
+.site-preloader::after {
+    border-color: rgba(192,132,252,.55);
+    box-shadow:
+        0 0 28px rgba(34,211,238,.18),
+        0 0 42px rgba(251,113,133,.14),
+        inset 0 0 22px rgba(139,92,246,.16);
+}
