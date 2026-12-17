@@ -960,3 +960,30 @@ html.intro-already-seen .site-preloader {
         0 0 42px rgba(251,113,133,.14),
         inset 0 0 22px rgba(139,92,246,.16);
 }
+
+
+/* GLOBAL TEXT DESCENDER SAFETY — prevent the lower parts of glyphs
+   (g, j, p, q, y) from being clipped across the site. */
+:where(h1, h2, h3, h4, h5, h6, p, a, span, li, label, button, small, strong, em, code, .section-index, .chip-label, .chip-value, .link-handle, .footer-meta) {
+    line-height: 1.4 !important;
+    overflow: visible;
+    text-decoration-skip-ink: auto;
+}
+
+.hero-headline,
+.hero-subtitle,
+.section-title,
+.section-subtitle,
+.about-lead,
+.about-paragraphs p,
+.timeline-title,
+.timeline-org,
+.timeline-desc,
+.contact-email-link,
+.footer-brand {
+    line-height: 1.4 !important;
+    padding-block: 0.06em 0.12em;
+    overflow: visible !important;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+}
