@@ -43,12 +43,22 @@
             global.localStorage.setItem(introKey, "1");
         } catch (error) {}
 
-        // Reveal the page content while the water drop expands, not after it.
-        observeReveals(document);
-        const delay = prefersReducedMotion() ? 150 : 2100;
-        global.setTimeout(() => {
-            preloader.classList.add("hidden");
-        }, delay);
+        // Start the intro only after the document and its assets have loaded.
+        // Keep the page covered during the animation, then reveal it smoothly.
+        const startIntro = () => {
+            preloader.classList.add("intro-playing");
+            const delay = prefersReducedMotion() ? 0 : 2100;
+            global.setTimeout(() => {
+                preloader.classList.add("hidden");
+                observeReveals(document);
+            }, delay);
+        };
+
+        if (document.readyState === "complete") {
+            startIntro();
+        } else {
+            global.addEventListener("load", startIntro, { once: true });
+        }
     }
 
     /* ------------------------------------------------------------------------
