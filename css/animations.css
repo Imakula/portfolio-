@@ -826,3 +826,39 @@ html.intro-already-seen .site-preloader {
     .site-preloader::after,
     .preloader-ring { animation: none !important; }
 }
+
+
+/* First-visit intro: wait for page load, cover the site, then reveal it. */
+.site-preloader {
+    background: var(--bg-base) !important;
+    opacity: 1;
+    visibility: visible;
+}
+.site-preloader::before,
+.site-preloader::after,
+.site-preloader .preloader-ring,
+.site-preloader .preloader-inner,
+.site-preloader .preloader-name,
+.site-preloader .preloader-bar-fill {
+    animation-play-state: paused !important;
+}
+.site-preloader.intro-playing::before,
+.site-preloader.intro-playing::after,
+.site-preloader.intro-playing .preloader-ring,
+.site-preloader.intro-playing .preloader-inner,
+.site-preloader.intro-playing .preloader-name,
+.site-preloader.intro-playing .preloader-bar-fill {
+    animation-play-state: running !important;
+}
+.site-preloader.intro-playing .preloader-ring {
+    animation: slowSpin 2.8s linear infinite, introRingBreathe 1.8s ease-in-out infinite;
+}
+.site-preloader.intro-playing .preloader-inner {
+    animation: slowSpinReverse 1.2s linear infinite;
+}
+.site-preloader.hidden {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 500ms cubic-bezier(.22,1,.36,1), visibility 500ms ease;
+}
