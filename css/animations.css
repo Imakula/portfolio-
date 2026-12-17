@@ -630,3 +630,74 @@
         display: none;
     }
 }
+
+
+/* ==========================================================================
+   WATER-DROP PAGE INTRO — expanding drop reveals the page (all devices)
+   ========================================================================== */
+.site-preloader {
+    isolation: isolate;
+    overflow: hidden;
+    background: transparent;
+}
+
+.site-preloader::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    left: 50%;
+    top: 50%;
+    width: 28px;
+    height: 28px;
+    border-radius: 52% 48% 58% 42%;
+    background: radial-gradient(circle at 32% 28%, #ffffff 0%, var(--accent-cyan) 12%, var(--accent-blue) 48%, var(--bg-base) 100%);
+    box-shadow: 0 0 28px color-mix(in srgb, var(--accent-cyan) 55%, transparent);
+    transform: translate(-50%, -50%) rotate(-45deg) scale(0.08);
+    transform-origin: center;
+    animation: waterDropReveal 2.1s cubic-bezier(0.16, 0.72, 0.22, 1) forwards;
+    will-change: transform, border-radius;
+}
+
+.site-preloader.hidden::before {
+    animation: none;
+}
+
+.preloader-ring,
+.preloader-name,
+.preloader-bar {
+    animation: preloaderContentOut 650ms ease 1.25s forwards;
+}
+
+@keyframes waterDropReveal {
+    0% {
+        transform: translate(-50%, -50%) rotate(-45deg) scale(0.08);
+        border-radius: 52% 48% 58% 42%;
+    }
+    18% {
+        transform: translate(-50%, -50%) rotate(-12deg) scale(1.15);
+        border-radius: 50% 50% 55% 45%;
+    }
+    100% {
+        transform: translate(-50%, -50%) rotate(0deg) scale(125);
+        border-radius: 50%;
+    }
+}
+
+@keyframes preloaderContentOut {
+    to {
+        opacity: 0;
+        transform: scale(0.86);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .site-preloader::before {
+        animation: none;
+        transform: translate(-50%, -50%) scale(125);
+    }
+    .preloader-ring,
+    .preloader-name,
+    .preloader-bar {
+        animation: none;
+    }
+}
