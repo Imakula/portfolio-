@@ -987,3 +987,42 @@ html.intro-already-seen .site-preloader {
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
 }
+
+
+/* MOBILE + DESKTOP TEXT CLIPPING GUARD — keep full glyph line boxes visible. */
+:where(p, li, .about-lead, .about-paragraphs p, .timeline-title, .timeline-org,
+       .timeline-desc, .section-subtitle, .hero-intro, .hero-role,
+       .contact-email-link, .contact-label, .form-notice, .form-status,
+       .footer-meta, .footer-bottom, .link-handle) {
+    line-height: 1.6 !important;
+    overflow: visible !important;
+    padding-block: 0.04em 0.12em;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: auto;
+}
+
+:where(h1, h2, h3, h4, h5, h6, .section-title, .hero-headline) {
+    line-height: 1.28 !important;
+    overflow: visible !important;
+    padding-block: 0.04em 0.1em;
+}
+
+.about-narrative,
+.about-narrative.reveal,
+.about-paragraphs,
+.timeline-item,
+.contact-details,
+.contact-form,
+.section-header {
+    height: auto !important;
+    min-height: 0;
+    max-height: none !important;
+    overflow: visible !important;
+}
+
+.about-narrative.reveal,
+.timeline-item.reveal-item,
+.contact-details.reveal-item,
+.contact-form.reveal-item {
+    contain: none !important;
+}
