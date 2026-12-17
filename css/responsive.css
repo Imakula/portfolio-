@@ -1048,3 +1048,10 @@ textarea {
         margin-bottom: 18px;
     }
 }
+
+/* Keep the mobile menu button comfortably inside the right edge */
+@media (max-width: 640px) {
+    .site-header .header-actions {
+        margin-right: 8px;
+    }
+}
