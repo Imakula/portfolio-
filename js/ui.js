@@ -26,10 +26,28 @@
     function initPreloader() {
         const preloader = document.getElementById("site-preloader");
         if (!preloader) return;
+
+        const introKey = "aurora-portfolio-intro-seen";
+        let alreadySeen = false;
+        try {
+            alreadySeen = global.localStorage.getItem(introKey) === "1";
+        } catch (error) {}
+
+        if (alreadySeen) {
+            preloader.classList.add("hidden");
+            observeReveals(document);
+            return;
+        }
+
+        try {
+            global.localStorage.setItem(introKey, "1");
+        } catch (error) {}
+
+        // Reveal the page content while the water drop expands, not after it.
+        observeReveals(document);
         const delay = prefersReducedMotion() ? 150 : 2100;
         global.setTimeout(() => {
             preloader.classList.add("hidden");
-            observeReveals(document);
         }, delay);
     }
 
