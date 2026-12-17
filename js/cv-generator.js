@@ -12,6 +12,8 @@
     "use strict";
 
     let currentBlobUrl = null;
+    let lastConfig = {};
+    let lastProjects = [];
 
     function toAscii(text) {
         return String(text ?? "")
@@ -73,7 +75,18 @@
             }
         }
 
+        const theme = document.documentElement.getAttribute("data-theme") || "light";
+        const palettes = {
+            light: { accent: [0.055, 0.455, 0.565], body: [0.059, 0.090, 0.165] },
+            dark: { accent: [0.133, 0.827, 0.933], body: [0.945, 0.961, 0.976] },
+            ocean: { accent: [0.176, 0.831, 0.749], body: [0.925, 0.996, 1.000] },
+            sunset: { accent: [0.984, 0.443, 0.522], body: [0.992, 0.957, 1.000] }
+        };
+        const palette = palettes[theme] || palettes.light;
+        function pdfColor(rgb) { return rgb.map((v) => Number(v).toFixed(3)).join(" "); }
         function putLine(font, size, x, lineY, text) {
+            const rgb = font === "F1" ? palette.accent : palette.body;
+            commands.push(pdfColor(rgb) + " rg");
             commands.push(`/${font} ${size} Tf 1 0 0 1 ${x} ${lineY} Tm (${escapePdfText(text)}) Tj`);
         }
 
@@ -228,7 +241,9 @@
     }
 
     function refreshPreview(config, visibleProjects) {
-        const blob = buildPdfBytes(config || {}, visibleProjects || []);
+        lastConfig = config || {};
+        lastProjects = visibleProjects || [];
+        const blob = buildPdfBytes(lastConfig, lastProjects);
         if (currentBlobUrl) {
             URL.revokeObjectURL(currentBlobUrl);
         }
@@ -247,6 +262,10 @@
         return currentBlobUrl;
     }
 
+    function refreshTheme() {
+        refreshPreview(lastConfig, lastProjects);
+    }
+
     function downloadDynamicCv(config, visibleProjects) {
         const blob = buildPdfBytes(config || {}, visibleProjects || []);
         const url = URL.createObjectURL(blob);
@@ -262,6 +281,7 @@
 
     global.AuroraCV = {
         refreshPreview,
+        refreshTheme,
         download: downloadDynamicCv
     };
 })(window);
