@@ -1031,3 +1031,20 @@ textarea {
         grid-template-columns: minmax(0, 1fr) !important;
     }
 }
+
+
+/* HERO HEADLINE — preserve font descenders (g, y, p, q) without clipping */
+.hero-headline {
+    line-height: 1.48;
+    padding-block: 0.06em 0.14em;
+    overflow: visible;
+    box-sizing: content-box;
+}
+
+@media (max-width: 640px) {
+    .hero-headline {
+        line-height: 1.5;
+        padding-block: 0.08em 0.16em;
+        margin-bottom: 18px;
+    }
+}
