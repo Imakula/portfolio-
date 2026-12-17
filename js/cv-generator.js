@@ -63,7 +63,7 @@
 
         function newPage() {
             if (commands.length > 0) {
-                pages.push(`${pdfColor(palette.background)} rg 0 0 595 842 re f\nBT\n${commands.join("\n")}\nET`);
+                pages.push(`${pdfColor(palette.background)} rg 0 0 595 842 re f\n${commands.join("\n")}`);
             }
             commands = [];
             y = 790;
@@ -86,8 +86,7 @@
         function pdfColor(rgb) { return rgb.map((v) => Number(v).toFixed(3)).join(" "); }
         function putLine(font, size, x, lineY, text) {
             const rgb = font === "F1" ? palette.accent : palette.body;
-            commands.push(pdfColor(rgb) + " rg");
-            commands.push(`/${font} ${size} Tf 1 0 0 1 ${x} ${lineY} Tm (${escapePdfText(text)}) Tj`);
+            commands.push(`q\n${pdfColor(rgb)} rg\nBT\n/${font} ${size} Tf 1 0 0 1 ${x} ${lineY} Tm (${escapePdfText(text)}) Tj\nET\nQ`);
         }
 
         function addHeading(title) {
@@ -192,7 +191,7 @@
         }
 
         if (commands.length > 0) {
-            pages.push(`BT\n${commands.join("\n")}\nET`);
+            pages.push(`${pdfColor(palette.background)} rg 0 0 595 842 re f\n${commands.join("\n")}`);
         }
 
         // Assemble multi-page PDF structure
