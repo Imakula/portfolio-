@@ -174,9 +174,10 @@ const portfolioConfig = {
     projectSettings: {
         excludeForksByDefault: true,
         perPage: 100,
-        featuredProjects: ["-Campus_Notes", "blake-global-website", "vkehi-vpn-website"],
+        featuredProjects: ["-Campus_Notes", "blake-global-website", "vkehi-vpn-website", "portfolio-"],
         hiddenProjects: ["PostSystem", "WhatsApp_apps", "vihangaimakula_Portfolio"],
         customDescriptions: {
+            "portfolio-": "Personal Professional Portfolio Website — K.A. Vihanga Imakula",
             "vkehi-vpn-website":
                 "Web platform for VPN & free-internet tunneling configuration and order management, built with HTML, CSS, JavaScript, Node.js, and Supabase.",
             "PostSystem":
