@@ -1,0 +1,260 @@
+/* ==========================================================================
+   AURORA PORTFOLIO — RESPONSIVE LAYOUTS (css/responsive.css)
+   Breakpoints: Laptop (<= 1120px), Tablet (<= 900px), Mobile (<= 640px)
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   LAPTOP (<= 1120px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 1120px) {
+    .container {
+        width: min(var(--container-max), calc(100% - 40px));
+    }
+
+    .hero-grid {
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: 32px;
+    }
+
+    .about-editorial-grid {
+        gap: 32px;
+    }
+
+    .project-spotlight {
+        flex: 0 0 min(680px, 88vw);
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .cv-panel {
+        gap: 28px;
+        padding: 28px;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   TABLET (<= 900px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 900px) {
+    .primary-nav {
+        display: none;
+    }
+
+    .mobile-menu-toggle {
+        display: inline-flex;
+    }
+
+    .hero-section {
+        min-height: auto;
+        padding-top: calc(var(--header-height) + 40px);
+        padding-bottom: 84px;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 44px;
+    }
+
+    .hero-visual {
+        order: -1;
+    }
+
+    .signature-stage {
+        width: min(290px, 74vw);
+    }
+
+    .about-editorial-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .skill-cluster,
+    .skill-cluster:first-child {
+        grid-column: span 12;
+    }
+
+    .project-card,
+    .project-card.wide {
+        grid-column: span 12;
+    }
+
+    .cv-panel {
+        grid-template-columns: 1fr;
+    }
+
+    .cv-preview-card {
+        min-height: 300px;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .cursor-glow {
+        display: none;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   MOBILE (<= 640px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 640px) {
+    :root {
+        --header-height: 68px;
+    }
+
+    .container {
+        width: calc(100% - 28px);
+    }
+
+    .section {
+        padding-block: 68px;
+    }
+
+    .brand-sub {
+        display: none;
+    }
+
+    .hero-eyebrow {
+        font-size: 0.72rem;
+        padding: 6px 11px;
+    }
+
+    .hero-name {
+        font-size: clamp(2.15rem, 11vw, 3rem);
+    }
+
+    .hero-headline {
+        font-size: 1.15rem;
+    }
+
+    .hero-intro {
+        font-size: 0.96rem;
+    }
+
+    .hero-cta-group {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-cta-group .btn {
+        width: 100%;
+    }
+
+    .signature-stage {
+        width: min(240px, 68vw);
+    }
+
+    .signature-meta-chip {
+        padding: 6px 10px;
+    }
+
+    .scroll-indicator {
+        bottom: 14px;
+    }
+
+    .scroll-line {
+        height: 28px;
+    }
+
+    .timeline {
+        padding-left: 20px;
+    }
+
+    .timeline-item {
+        padding: 20px 18px;
+    }
+
+    .timeline-item::before {
+        left: -27px;
+        top: 26px;
+        width: 10px;
+        height: 10px;
+    }
+
+    .skill-cluster {
+        padding: 20px 18px;
+    }
+
+    .projects-controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .search-field {
+        flex: 1 1 auto;
+    }
+
+    .control-group {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    .control-select {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .project-spotlight {
+        flex: 0 0 88vw;
+        padding: 20px 18px;
+    }
+
+    .project-card {
+        flex: 0 0 86vw;
+        padding: 20px 18px;
+    }
+
+    .form-actions-row {
+        grid-template-columns: 1fr;
+    }
+
+    .project-actions {
+        flex-direction: column;
+    }
+
+    .project-actions .btn {
+        width: 100%;
+    }
+
+    .cv-panel {
+        padding: 22px 18px;
+    }
+
+    .cv-actions {
+        flex-direction: column;
+    }
+
+    .cv-actions .btn {
+        width: 100%;
+    }
+
+    .contact-card,
+    .contact-form {
+        padding: 22px 18px;
+    }
+
+    .contact-link-item {
+        padding: 15px 16px;
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+
+    .aurora-particles {
+        opacity: 0.72;
+    }
+
+    .floating-top-btn {
+        right: 14px;
+        bottom: 14px;
+        width: 42px;
+        height: 42px;
+    }
+}

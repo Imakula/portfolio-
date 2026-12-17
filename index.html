@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Vihanga Imakula — Creative Developer & BICT Honours undergraduate at the University of Vavuniya. Personal portfolio showcasing software projects, technical skills, and GitHub work.">
+    <meta name="author" content="Vihanga Imakula">
+    <meta name="theme-color" content="#f5f7fb">
+    <title>Vihanga Imakula — Creative Developer Portfolio</title>
+
+    <!-- Google Fonts: Syne (Display), Plus Jakarta Sans (Body), JetBrains Mono (Code/Meta) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Stylesheets (Relative paths for GitHub Pages compatibility) -->
+    <link rel="stylesheet" href="css/style.css?v=20261217b">
+    <link rel="stylesheet" href="css/animations.css?v=20261217b">
+    <link rel="stylesheet" href="css/responsive.css?v=20261217b">
+</head>
+<body>
+    <!-- 2.2s Smooth Intro Preloader (PC & Mobile) -->
+    <div class="site-preloader" id="site-preloader" aria-hidden="true">
+        <div class="preloader-ring">
+            <div class="preloader-inner">VI</div>
+        </div>
+        <div class="preloader-name">Vihanga Imakula</div>
+        <div class="preloader-bar"><div class="preloader-bar-fill"></div></div>
+    </div>
+
+    <!-- Accessibility: Skip to main content -->
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Smooth Scroll Progress Indicator -->
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+    <!-- Floating Back-to-Top Button -->
+    <button type="button" class="floating-top-btn" id="floating-top-btn" aria-label="Scroll back to top" title="Back to top">↑</button>
+
+    <!-- Subtle Cursor-Following Glow (Desktop) -->
+    <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+
+    <!-- ====================================================================
+         HEADER & NAVIGATION
+         ==================================================================== -->
+    <header class="site-header" id="site-header">
+        <div class="container header-inner">
+            <a href="#home" class="brand-mark" aria-label="Vihanga Imakula Home">
+                <span class="brand-monogram" aria-hidden="true">
+                    <svg viewBox="0 0 40 40" width="32" height="32" fill="none">
+                        <rect x="2" y="2" width="36" height="36" rx="10" stroke="url(#brandGrad)" stroke-width="1.5"/>
+                        <path d="M11 13L17.5 27L24 13" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M28 13V27" stroke="url(#brandGrad)" stroke-width="2.2" stroke-linecap="round"/>
+                        <defs>
+                            <linearGradient id="brandGrad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#22d3ee"/>
+                                <stop offset="1" stop-color="#8b5cf6"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </span>
+                <span class="brand-text">
+                    <span class="brand-name" data-config="name">Vihanga Imakula</span>
+                    <span class="brand-sub" data-config="title">Creative Developer</span>
+                </span>
+            </a>
+
+            <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#education" class="nav-link">Education</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#cv" class="nav-link">CV</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button
+                    type="button"
+                    class="theme-toggle"
+                    id="theme-toggle"
+                    aria-label="Switch color theme"
+                    title="Switch between Light, Dark, Ocean, and Sunset themes"
+                >
+                    <span class="theme-icon" id="theme-icon" aria-hidden="true">☀</span>
+                    <span class="theme-label" id="theme-label">Light</span>
+                </button>
+
+                <button
+                    type="button"
+                    class="mobile-menu-toggle"
+                    id="mobile-menu-toggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="mobile-drawer"
+                >
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+        <nav aria-label="Mobile Navigation">
+            <ul class="mobile-nav-list">
+                <li><a href="#home" class="mobile-nav-link">01. Home</a></li>
+                <li><a href="#about" class="mobile-nav-link">02. About Me</a></li>
+                <li><a href="#education" class="mobile-nav-link">03. Education</a></li>
+                <li><a href="#skills" class="mobile-nav-link">04. Technical Skills</a></li>
+                <li><a href="#projects" class="mobile-nav-link">05. Projects</a></li>
+                <li><a href="#experience" class="mobile-nav-link">06. Experience</a></li>
+                <li><a href="#cv" class="mobile-nav-link">07. CV / Resume</a></li>
+                <li><a href="#contact" class="mobile-nav-link">08. Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <main id="main-content">
+        <!-- ================================================================
+             A. HERO SECTION (HOME)
+             ================================================================ -->
+        <section class="hero-section" id="home" aria-labelledby="hero-name">
+            <!-- Signature 02: Animated Aurora Background + Subtle Particles -->
+            <div class="aurora-backdrop" aria-hidden="true">
+                <div class="aurora-ribbon aurora-ribbon-1"></div>
+                <div class="aurora-ribbon aurora-ribbon-2"></div>
+                <div class="aurora-ribbon aurora-ribbon-3"></div>
+                <div class="aurora-grid-overlay"></div>
+                <canvas id="aurora-particles" class="aurora-particles"></canvas>
+            </div>
+
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <div class="hero-eyebrow reveal">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        <span data-config="university">University of Vavuniya</span>
+                        <span class="eyebrow-sep" aria-hidden="true">—</span>
+                        <span data-config="degree">BICT Honours</span>
+                    </div>
+
+                    <h1 class="hero-name reveal" id="hero-name">
+                        <span data-config="name">Vihanga Imakula</span>
+                    </h1>
+
+                    <p class="hero-role reveal" data-config="title">Creative Developer</p>
+
+                    <p class="hero-headline reveal" data-config="headline">
+                        Building Digital Experiences Beyond the Ordinary.
+                    </p>
+
+                    <p class="hero-intro reveal" data-config="heroIntro">
+                        BICT Honours undergraduate at the University of Vavuniya crafting clean, accessible, and purposeful web interfaces and software systems.
+                    </p>
+
+                    <div class="hero-cta-group reveal">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>Explore Projects</span>
+                            <span class="btn-arrow" aria-hidden="true">→</span>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <span>Contact Me</span>
+                        </a>
+                    </div>
+
+                    <div class="hero-social-row reveal">
+                        <a
+                            href="https://github.com/Imakula"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="social-pill"
+                            data-config-href="githubUrl"
+                            aria-label="Visit Vihanga Imakula on GitHub"
+                        >
+                            <svg class="social-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                            </svg>
+                            <span>GitHub</span>
+                        </a>
+
+                        <a
+                            href="https://www.linkedin.com/in/vihanga-imakula-856567366"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="social-pill"
+                            data-config-href="linkedinUrl"
+                            aria-label="Visit Vihanga Imakula on LinkedIn"
+                        >
+                            <svg class="social-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                            </svg>
+                            <span>LinkedIn</span>
+                        </a>
+
+                        <a
+                            href="https://wa.me/94711213316"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="social-pill"
+                            id="hero-whatsapp-link"
+                            aria-label="Message Vihanga Imakula on WhatsApp"
+                        >
+                            <svg class="social-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2zm5.82 14.01c-.25.7-1.44 1.34-1.99 1.42-.51.08-1.15.11-1.85-.11-.42-.13-.96-.31-1.66-.61-2.92-1.26-4.82-4.2-4.97-4.4-.15-.2-1.19-1.58-1.19-3.02 0-1.44.75-2.14 1.02-2.43.27-.29.59-.36.79-.36.2 0 .39 0 .56.01.18.01.42-.07.66.5.25.59.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.02 1.12.99 2.06 1.3 2.36 1.45.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.72.81 2.01.96.29.15.49.22.56.34.07.12.07.69-.18 1.39z"/>
+                            </svg>
+                            <span>WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Signature 01: Profile Portrait + Animated Identity Ring -->
+                <div class="hero-visual reveal">
+                    <div class="signature-stage" data-parallax="0.06">
+                        <div class="signature-ring signature-ring-outer" aria-hidden="true"></div>
+                        <div class="signature-ring signature-ring-inner" aria-hidden="true"></div>
+
+                        <div class="hero-photo-frame">
+                            <img
+                                src="assets/images/profile.jpg"
+                                alt="Portrait of Vihanga Imakula"
+                                class="hero-profile-photo"
+                                data-config-src="profileImage"
+                                loading="eager"
+                            >
+                        </div>
+
+                        <div class="signature-meta-chip signature-chip-top">
+                            <span class="chip-label">IDENTITY</span>
+                            <span class="chip-value" data-config="initials">VI</span>
+                        </div>
+                        <div class="signature-meta-chip signature-chip-bottom">
+                            <span class="chip-label">DISCIPLINE</span>
+                            <span class="chip-value" data-config="degree">BICT Honours</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <a href="#about" class="scroll-indicator" aria-label="Scroll to About Me section">
+                <span class="scroll-line"></span>
+                <span class="scroll-text">Scroll</span>
+            </a>
+        </section>
+
+        <!-- ================================================================
+             B. ABOUT ME SECTION (Editorial Composition)
+             ================================================================ -->
+        <section class="section about-section" id="about" aria-labelledby="about-heading">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-index">01 // PROFILE</span>
+                    <h2 class="section-title" id="about-heading">About Me</h2>
+                </div>
+
+                <div class="about-editorial-grid">
+                    <div class="about-narrative reveal">
+                        <p class="about-lead" id="about-lead"></p>
+                        <div class="about-paragraphs" id="about-paragraphs"></div>
+                    </div>
+
+                    <div class="about-highlights reveal" id="about-highlights">
+                        <!-- Populated dynamically from js/config.js -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================
+             C. EDUCATION SECTION (Academic Timeline)
+             ================================================================ -->
+        <section class="section education-section" id="education" aria-labelledby="education-heading">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-index">02 // ACADEMICS</span>
+                    <h2 class="section-title" id="education-heading">Education</h2>
+                    <p class="section-subtitle">Academic foundation in Information &amp; Communication Technology.</p>
+                </div>
+
+                <div class="timeline" id="education-timeline">
+                    <!-- Populated dynamically from js/config.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================
+             D. TECHNICAL SKILLS SECTION (Categorized Constellation)
+             ================================================================ -->
+        <section class="section skills-section" id="skills" aria-labelledby="skills-heading">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-index">03 // CAPABILITIES</span>
+                    <h2 class="section-title" id="skills-heading">Technical Skills</h2>
+                    <p class="section-subtitle">Core technologies, languages, and system analysis practices.</p>
+                </div>
+
+                <div class="skills-constellation" id="skills-grid">
+                    <!-- Populated dynamically from js/config.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================
+             E. PROJECT SHOWCASE SECTION (GitHub REST API)
+             ================================================================ -->
+        <section class="section projects-section" id="projects" aria-labelledby="projects-heading">
+            <div class="container">
+                <div class="section-header projects-header reveal">
+                    <div>
+                        <span class="section-index">04 // WORK &amp; CODE</span>
+                        <h2 class="section-title" id="projects-heading">Project Showcase</h2>
+                        <p class="section-subtitle">
+                            Live public repositories fetched directly from GitHub for
+                            <a href="https://github.com/Imakula" target="_blank" rel="noopener noreferrer" class="inline-link" data-config-href="githubUrl">@<span data-config="githubUsername">Imakula</span></a>.
+                        </p>
+                    </div>
+
+                    <button type="button" class="btn btn-secondary btn-refresh" id="refresh-projects-btn" aria-label="Refresh GitHub repositories">
+                        <span class="refresh-icon" aria-hidden="true">↻</span>
+                        <span>Refresh Projects</span>
+                    </button>
+                </div>
+
+                <!-- Project Controls Bar -->
+                <div class="projects-controls reveal" role="region" aria-label="Filter and search projects">
+                    <div class="search-field">
+                        <label for="project-search" class="sr-only">Search projects by name or description</label>
+                        <input
+                            type="search"
+                            id="project-search"
+                            class="control-input"
+                            placeholder="Search repositories by name or description..."
+                            autocomplete="off"
+                        >
+                    </div>
+
+                    <div class="control-group">
+                        <label for="project-sort" class="sr-only">Sort repositories</label>
+                        <select id="project-sort" class="control-select" aria-label="Sort projects">
+                            <option value="updated">Sort: Recently Updated</option>
+                            <option value="stars">Sort: Most Starred</option>
+                            <option value="name">Sort: Name (A–Z)</option>
+                        </select>
+
+                        <label class="fork-toggle">
+                            <input type="checkbox" id="include-forks-toggle">
+                            <span>Include forks</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Language Filter Pills -->
+                <div class="language-filters reveal" id="language-filters" role="group" aria-label="Filter projects by programming language">
+                    <!-- Populated dynamically -->
+                </div>
+
+                <!-- Dynamic Status / Rate-Limit / Error Banner -->
+                <div id="projects-status" class="projects-status" aria-live="polite"></div>
+
+                <!-- Horizontal Carousel Navigation Bar -->
+                <div class="projects-carousel-bar reveal">
+                    <span class="projects-carousel-hint">Swipe or use arrows to browse projects sideways →</span>
+                    <div class="projects-carousel-arrows">
+                        <button type="button" class="carousel-arrow-btn" id="projects-prev-btn" aria-label="Scroll projects left">←</button>
+                        <button type="button" class="carousel-arrow-btn" id="projects-next-btn" aria-label="Scroll projects right">→</button>
+                    </div>
+                </div>
+
+                <!-- Horizontal Project Track (Featured + Regular) -->
+                <div class="projects-horizontal-track" id="projects-track">
+                    <div id="projects-featured" class="projects-featured"></div>
+                    <div id="projects-grid" class="projects-grid"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================
+             F. EXPERIENCE & ACTIVITIES SECTION
+             ================================================================ -->
+        <section class="section experience-section" id="experience" aria-labelledby="experience-heading">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-index">05 // JOURNEY</span>
+                    <h2 class="section-title" id="experience-heading">Experience &amp; Activities</h2>
+                    <p class="section-subtitle">Academic initiatives, collaborative work, and continuous development.</p>
+                </div>
+
+                <div class="timeline" id="experience-timeline">
+                    <!-- Populated dynamically from js/config.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================
+             G. CV / RESUME SECTION
+             ================================================================ -->
+        <section class="section cv-section" id="cv" aria-labelledby="cv-heading">
+            <div class="container">
+                <div class="cv-panel reveal">
+                    <div class="cv-info">
+                        <span class="section-index">06 // CURRICULUM VITAE</span>
+                        <h2 class="section-title" id="cv-heading">Resume &amp; CV</h2>
+                        <p class="cv-summary" id="cv-summary"></p>
+
+                        <div class="cv-actions">
+                            <a
+                                href="assets/cv/my-cv.pdf"
+                                download
+                                class="btn btn-primary"
+                                id="cv-download-btn"
+                            >
+                                <span>Download CV (PDF)</span>
+                                <span aria-hidden="true">↓</span>
+                            </a>
+                            <a
+                                href="assets/cv/my-cv.pdf"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="btn btn-secondary"
+                                id="cv-view-btn"
+                            >
+                                <span>Open in New Tab</span>
+                                <span aria-hidden="true">↗</span>
+                            </a>
+                        </div>
+                        <p class="cv-note">
+                            Stored at <code id="cv-path-label">assets/cv/my-cv.pdf</code> — replaceable directly without code changes.
+                        </p>
+                    </div>
+
+                    <div class="cv-preview-card" aria-label="CV Document Preview">
+                        <div class="cv-preview-header">
+                            <span class="preview-dot"></span>
+                            <span class="preview-dot"></span>
+                            <span class="preview-dot"></span>
+                            <span class="preview-filename" data-config="cvFileName">Vihanga_Imakula_CV.pdf</span>
+                        </div>
+                        <div class="cv-preview-body">
+                            <object
+                                id="cv-pdf-object"
+                                data="assets/cv/my-cv.pdf"
+                                type="application/pdf"
+                                class="cv-embed"
+                                aria-label="Embedded PDF preview of Vihanga Imakula's CV"
+                            >
+                                <div class="cv-fallback">
+                                    <p>Inline PDF preview is unavailable in this browser.</p>
+                                    <a href="assets/cv/my-cv.pdf" target="_blank" rel="noopener noreferrer" class="inline-link">Open PDF directly</a>
+                                </div>
+                            </object>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================
+             H. CONTACT SECTION
+             ================================================================ -->
+        <section class="section contact-section" id="contact" aria-labelledby="contact-heading">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-index">07 // CONNECT</span>
+                    <h2 class="section-title" id="contact-heading">Let's Connect</h2>
+                    <p class="section-subtitle">Open to internship opportunities, academic collaboration, and software engineering conversations.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-details reveal-item">
+                        <div class="contact-card">
+                            <span class="contact-label">Primary Email</span>
+                            <a href="mailto:vihangaimakulakav@gmail.com" class="contact-email-link" id="contact-email-link" data-config="email">
+                                vihangaimakulakav@gmail.com
+                            </a>
+                            <button type="button" class="btn-copy-email" id="copy-email-btn">
+                                Copy Email Address
+                            </button>
+                            <span class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></span>
+                        </div>
+
+                        <div class="contact-links-list">
+                            <a
+                                href="https://github.com/Imakula"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="contact-link-item"
+                                data-config-href="githubUrl"
+                            >
+                                <span class="link-platform">GitHub</span>
+                                <span class="link-handle">@<span data-config="githubUsername">Imakula</span> ↗</span>
+                            </a>
+                            <a
+                                href="https://www.linkedin.com/in/vihanga-imakula-856567366"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="contact-link-item"
+                                data-config-href="linkedinUrl"
+                            >
+                                <span class="link-platform">LinkedIn</span>
+                                <span class="link-handle">Vihanga Imakula ↗</span>
+                            </a>
+                            <a
+                                href="https://wa.me/94711213316"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="contact-link-item"
+                                id="contact-whatsapp-link"
+                            >
+                                <span class="link-platform">WhatsApp (Direct Chat)</span>
+                                <span class="link-handle"><span data-config="whatsappDisplay">071 121 3316</span> ↗</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <form class="contact-form reveal-item" id="contact-form" novalidate>
+                        <div class="form-notice">
+                            This static portfolio has no backend server. Submitting composes a message in your default email application via <code>mailto:</code>.
+                        </div>
+
+                        <div class="form-field">
+                            <label for="sender-name">Your Name</label>
+                            <input type="text" id="sender-name" name="name" required placeholder="e.g. Kasun Perera">
+                        </div>
+
+                        <div class="form-field">
+                            <label for="sender-subject">Subject</label>
+                            <input type="text" id="sender-subject" name="subject" required placeholder="e.g. Internship Opportunity">
+                        </div>
+
+                        <div class="form-field">
+                            <label for="sender-message">Message</label>
+                            <textarea id="sender-message" name="message" rows="4" required placeholder="Write your message here..."></textarea>
+                        </div>
+
+                        <div class="form-actions-row">
+                            <button type="submit" class="btn btn-primary btn-full">
+                                <span>Compose Email</span>
+                                <span aria-hidden="true">→</span>
+                            </button>
+                            <button type="button" class="btn btn-whatsapp btn-full" id="send-whatsapp-btn">
+                                <span>Send via WhatsApp</span>
+                                <span aria-hidden="true">↗</span>
+                            </button>
+                        </div>
+                        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ====================================================================
+         I. FOOTER
+         ==================================================================== -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-identity">
+                <span class="footer-brand" data-config="name">Vihanga Imakula</span>
+                <span class="footer-meta">· <span data-config="degree">BICT Honours</span>, <span data-config="university">University of Vavuniya</span></span>
+            </div>
+
+            <nav class="footer-nav" aria-label="Footer Navigation">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#cv">CV</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="footer-actions">
+                <a href="https://github.com/Imakula" target="_blank" rel="noopener noreferrer" data-config-href="githubUrl">GitHub</a>
+                <a href="https://www.linkedin.com/in/vihanga-imakula-856567366" target="_blank" rel="noopener noreferrer" data-config-href="linkedinUrl">LinkedIn</a>
+                <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+                    ↑ Top
+                </button>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; <span id="current-year"></span> <span data-config="name">Vihanga Imakula</span>. Built with HTML5, CSS3, Vanilla JS &amp; GitHub REST API.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts (Load config first, then modules) -->
+    <script src="js/config.js?v=20261217b"></script>
+    <script src="js/cv-generator.js?v=20261217b"></script>
+    <script src="js/github.js?v=20261217b"></script>
+    <script src="js/ui.js?v=20261217b"></script>
+    <script src="js/main.js?v=20261217b"></script>
+</body>
+</html>

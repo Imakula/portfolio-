@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <defs>
+    <linearGradient id="bgCN" x1="0" y1="0" x2="960" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1324"/>
+      <stop offset="55%" stop-color="#111c36"/>
+      <stop offset="100%" stop-color="#1b1538"/>
+    </linearGradient>
+    <linearGradient id="accCN" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bgCN)"/>
+  <circle cx="810" cy="110" r="180" fill="#22d3ee" fill-opacity="0.12"/>
+  <circle cx="150" cy="460" r="200" fill="#8b5cf6" fill-opacity="0.14"/>
+  <!-- Browser Window -->
+  <rect x="64" y="48" width="832" height="444" rx="18" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+  <rect x="64" y="48" width="832" height="44" rx="18" fill="#1e293b"/>
+  <circle cx="96" cy="70" r="6" fill="#f87171"/>
+  <circle cx="118" cy="70" r="6" fill="#fbbf24"/>
+  <circle cx="140" cy="70" r="6" fill="#34d399"/>
+  <rect x="240" y="59" width="480" height="22" rx="11" fill="#0f172a"/>
+  <text x="480" y="74" fill="#94a3b8" font-family="monospace" font-size="12" text-anchor="middle">github.com/Imakula/-Campus_Notes</text>
+  <!-- Sidebar -->
+  <rect x="88" y="114" width="190" height="354" rx="12" fill="#162033" stroke="#26344d"/>
+  <text x="112" y="150" fill="#22d3ee" font-family="sans-serif" font-weight="700" font-size="16">Campus Notes</text>
+  <rect x="112" y="176" width="142" height="32" rx="8" fill="url(#accCN)" fill-opacity="0.22" stroke="#22d3ee" stroke-opacity="0.45"/>
+  <text x="128" y="197" fill="#f1f5f9" font-family="sans-serif" font-size="13">All Modules</text>
+  <rect x="112" y="220" width="142" height="28" rx="8" fill="#1e293b"/>
+  <text x="128" y="239" fill="#94a3b8" font-family="sans-serif" font-size="12">Upload Notes</text>
+  <rect x="112" y="258" width="142" height="28" rx="8" fill="#1e293b"/>
+  <text x="128" y="277" fill="#94a3b8" font-family="sans-serif" font-size="12">Saved Materials</text>
+  <!-- Main Cards -->
+  <rect x="302" y="114" width="566" height="96" rx="12" fill="#162033" stroke="#26344d"/>
+  <text x="328" y="148" fill="#f8fafc" font-family="sans-serif" font-weight="700" font-size="22">Campus Notes Sharing System</text>
+  <text x="328" y="176" fill="#94a3b8" font-family="sans-serif" font-size="13">Upload, organize &amp; access lecture notes and study resources across campus.</text>
+  <rect x="302" y="230" width="272" height="112" rx="12" fill="#162033" stroke="#22d3ee" stroke-opacity="0.35"/>
+  <text x="324" y="264" fill="#22d3ee" font-family="monospace" font-size="12">MODULE // BICT</text>
+  <text x="324" y="290" fill="#f1f5f9" font-family="sans-serif" font-weight="600" font-size="16">System Analysis &amp; Design</text>
+  <rect x="324" y="308" width="90" height="20" rx="6" fill="#22d3ee" fill-opacity="0.18"/>
+  <text x="369" y="322" fill="#22d3ee" font-family="monospace" font-size="11" text-anchor="middle">PDF Notes</text>
+  <rect x="596" y="230" width="272" height="112" rx="12" fill="#162033" stroke="#8b5cf6" stroke-opacity="0.35"/>
+  <text x="618" y="264" fill="#a78bfa" font-family="monospace" font-size="12">MODULE // WEB</text>
+  <text x="618" y="290" fill="#f1f5f9" font-family="sans-serif" font-weight="600" font-size="16">JavaScript &amp; Databases</text>
+  <rect x="618" y="308" width="96" height="20" rx="6" fill="#8b5cf6" fill-opacity="0.2"/>
+  <text x="666" y="322" fill="#c4b5fd" font-family="monospace" font-size="11" text-anchor="middle">Shared Lab</text>
+  <!-- Bottom bar -->
+  <rect x="302" y="362" width="566" height="106" rx="12" fill="#162033" stroke="#26344d"/>
+  <text x="328" y="400" fill="#f1f5f9" font-family="sans-serif" font-weight="600" font-size="15">Built with JavaScript, HTML5 &amp; CSS3</text>
+  <text x="328" y="428" fill="#64748b" font-family="monospace" font-size="12">Fast Search · Resource Categorization · Student Collaboration</text>
+</svg>
