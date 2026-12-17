@@ -1629,3 +1629,12 @@ textarea {
         padding-inline: 12px;
     }
 }
+
+
+/* Theme-aware navbar scroll progress indicator */
+.scroll-progress {
+    background: linear-gradient(90deg, var(--accent-cyan), var(--accent-violet), var(--accent-blue)) !important;
+    box-shadow: 0 0 9px color-mix(in srgb, var(--accent-cyan) 58%, transparent),
+                0 1px 5px color-mix(in srgb, var(--accent-violet) 42%, transparent);
+    transition: background 220ms ease, box-shadow 220ms ease;
+}
