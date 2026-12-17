@@ -731,3 +731,153 @@ textarea {
         font-size: 0.65rem;
     }
 }
+
+
+/* CV SECTION — stable layout and readable PDF area on phones */
+.cv-section,
+.cv-section .container {
+    min-width: 0;
+    width: 100%;
+}
+
+.cv-panel {
+    box-sizing: border-box;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: stretch;
+}
+
+.cv-info,
+.cv-preview-card,
+.cv-preview-body {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.cv-info {
+    overflow-wrap: anywhere;
+}
+
+.cv-preview-card {
+    width: 100%;
+    min-height: 420px;
+}
+
+.cv-preview-body {
+    width: 100%;
+    flex: 1 1 auto;
+    min-height: 360px;
+}
+
+.cv-embed {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 360px;
+    border: 0;
+}
+
+.cv-note {
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.cv-note code,
+.preview-filename {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+
+@media (max-width: 900px) {
+    .cv-panel {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .cv-preview-card {
+        min-height: 440px;
+    }
+
+    .cv-preview-body,
+    .cv-embed {
+        min-height: 380px;
+    }
+}
+
+@media (max-width: 640px) {
+    .cv-section .container {
+        width: calc(100% - 28px);
+    }
+
+    .cv-panel {
+        width: 100%;
+        padding: 22px 16px;
+        gap: 24px;
+    }
+
+    .cv-info {
+        width: 100%;
+    }
+
+    .cv-info .section-title {
+        font-size: clamp(1.8rem, 8vw, 2.5rem);
+        line-height: 1.12;
+    }
+
+    .cv-summary {
+        margin-block: 14px 20px;
+        line-height: 1.75;
+    }
+
+    .cv-actions {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 10px;
+        width: 100%;
+    }
+
+    .cv-actions .btn {
+        box-sizing: border-box;
+        width: 100%;
+        min-width: 0;
+        justify-content: center;
+        white-space: normal;
+        text-align: center;
+    }
+
+    .cv-note {
+        font-size: 0.76rem;
+    }
+
+    .cv-preview-card {
+        min-height: 400px;
+    }
+
+    .cv-preview-header {
+        min-width: 0;
+        padding: 10px 12px;
+    }
+
+    .preview-filename {
+        min-width: 0;
+        font-size: 0.68rem;
+    }
+
+    .cv-preview-body,
+    .cv-embed {
+        min-height: 340px;
+    }
+}
+
+@media (max-width: 380px) {
+    .cv-panel {
+        padding-inline: 13px;
+    }
+
+    .cv-preview-card {
+        min-height: 360px;
+    }
+
+    .cv-preview-body,
+    .cv-embed {
+        min-height: 300px;
+    }
+}
