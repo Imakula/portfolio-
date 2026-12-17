@@ -63,7 +63,7 @@
 
         function newPage() {
             if (commands.length > 0) {
-                pages.push(`BT\n${commands.join("\n")}\nET`);
+                pages.push(`${pdfColor(palette.background)} rg 0 0 595 842 re f\nBT\n${commands.join("\n")}\nET`);
             }
             commands = [];
             y = 790;
@@ -77,10 +77,10 @@
 
         const theme = document.documentElement.getAttribute("data-theme") || "light";
         const palettes = {
-            light: { accent: [0.055, 0.455, 0.565], body: [0.059, 0.090, 0.165] },
-            dark: { accent: [0.133, 0.827, 0.933], body: [0.945, 0.961, 0.976] },
-            ocean: { accent: [0.176, 0.831, 0.749], body: [0.925, 0.996, 1.000] },
-            sunset: { accent: [0.984, 0.443, 0.522], body: [0.992, 0.957, 1.000] }
+            light: { accent: [0.055, 0.455, 0.565], body: [0.059, 0.090, 0.165], background: [1, 1, 1] },
+            dark: { accent: [0.133, 0.827, 0.933], body: [0.945, 0.961, 0.976], background: [0.043, 0.063, 0.114] },
+            ocean: { accent: [0.176, 0.831, 0.749], body: [0.925, 0.996, 1.000], background: [0.031, 0.125, 0.180] },
+            sunset: { accent: [0.984, 0.443, 0.522], body: [0.992, 0.957, 1.000], background: [0.118, 0.067, 0.141] }
         };
         const palette = palettes[theme] || palettes.light;
         function pdfColor(rgb) { return rgb.map((v) => Number(v).toFixed(3)).join(" "); }
