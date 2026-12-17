@@ -1055,3 +1055,16 @@ textarea {
         margin-right: 8px;
     }
 }
+
+/* Keep the top navigation pinned while scrolling on mobile */
+@media (max-width: 900px) {
+    .site-header {
+        position: fixed !important;
+        top: 0;
+        left: 0;
+        right: 0;
+        width: 100%;
+        z-index: 1000;
+        transform: none !important;
+    }
+}
