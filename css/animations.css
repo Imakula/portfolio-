@@ -701,3 +701,14 @@
         animation: none;
     }
 }
+
+
+/* Skip the intro before first paint on returning visits (prevents a flash). */
+html.intro-already-seen .site-preloader {
+    display: none !important;
+}
+
+/* The page remains visible underneath the expanding drop on the first visit. */
+.site-preloader {
+    background: transparent;
+}
