@@ -712,3 +712,19 @@ html.intro-already-seen .site-preloader {
 .site-preloader {
     background: transparent;
 }
+
+
+/* Keep hero tagline glyphs fully rendered: avoid scaled/blurred text compositing. */
+.hero-headline.reveal,
+.hero-headline.reveal.is-visible {
+    opacity: 1 !important;
+    filter: none !important;
+    transform: none !important;
+    transition: none !important;
+    will-change: auto;
+    overflow: visible;
+    line-height: 1.55;
+    padding-block: 0.12em 0.2em;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+}
