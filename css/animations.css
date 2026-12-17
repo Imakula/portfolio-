@@ -862,3 +862,31 @@ html.intro-already-seen .site-preloader {
     pointer-events: none;
     transition: opacity 500ms cubic-bezier(.22,1,.36,1), visibility 500ms ease;
 }
+
+
+/* Prevent lower/upper glyph parts from being clipped in profile, timeline and contact text. */
+.about-lead,
+.about-paragraphs p,
+.timeline-title,
+.timeline-org,
+.timeline-desc,
+.contact-email-link,
+.footer-brand,
+.footer-meta {
+    overflow: visible !important;
+    line-height: 1.55;
+    padding-block: 0.08em 0.16em;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+}
+
+.footer-brand,
+.footer-meta {
+    display: inline-block;
+}
+
+.about-narrative.reveal,
+.timeline-item.reveal-item,
+.contact-details.reveal-item {
+    overflow: visible;
+}
