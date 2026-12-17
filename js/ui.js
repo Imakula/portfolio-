@@ -82,6 +82,10 @@
         if (toggleBtn) {
             toggleBtn.setAttribute("aria-label", `Current theme: ${themeObj.label}. Click to switch theme.`);
         }
+
+        if (global.AuroraCV && typeof global.AuroraCV.refreshTheme === "function") {
+            global.AuroraCV.refreshTheme();
+        }
     }
 
     function initThemeToggle() {
