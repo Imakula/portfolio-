@@ -1594,3 +1594,38 @@ textarea {
     font-size: 0.84rem;
     color: var(--text-muted);
 }
+
+/* Mobile navigation alignment */
+@media (max-width: 900px) {
+    .mobile-drawer {
+        box-sizing: border-box;
+        width: 100%;
+        padding: 16px 18px 24px;
+    }
+
+    .mobile-drawer nav {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+    }
+
+    .mobile-nav-list {
+        box-sizing: border-box;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+
+    .mobile-nav-list li {
+        width: 100%;
+        min-width: 0;
+        margin: 0;
+    }
+
+    .mobile-nav-link {
+        box-sizing: border-box;
+        width: 100%;
+        margin: 0;
+        padding-inline: 12px;
+    }
+}
