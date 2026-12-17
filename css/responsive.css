@@ -1013,3 +1013,21 @@ textarea {
         height: 320px;
     }
 }
+
+
+/* Fix CV reveal offsets: these two elements are not .reveal elements,
+   so their directional transforms otherwise remain applied after reveal. */
+@media (max-width: 900px) {
+    #cv .cv-info,
+    #cv .cv-preview-card {
+        transform: none !important;
+        translate: none !important;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    #cv .cv-panel {
+        grid-template-columns: minmax(0, 1fr) !important;
+    }
+}
