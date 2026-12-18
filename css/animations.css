@@ -961,10 +961,10 @@ html.intro-already-seen .site-preloader {
         inset 0 0 22px rgba(139,92,246,.16);
 }
 
-/* TEXT RENDERING FIX
-   Avoid transformed/filtered compositing layers around text. On some mobile
-   browsers these layers clip glyph ascenders/descenders even with overflow:visible.
-   Reveal effects now use opacity only; text keeps its natural line metrics. */
+/* TEXT-SAFE REVEALS
+   Keep text layers free of blur/filter effects to prevent glyph clipping.
+   Desktop visual cards receive a gentle movement entrance; mobile remains
+   opacity-only for reliable text rendering across mobile browsers. */
 .reveal,
 .reveal.is-visible,
 .reveal-item,
@@ -972,8 +972,7 @@ html.intro-already-seen .site-preloader {
 .skill-pill.reveal-pill,
 .skill-pill.reveal-pill.is-visible {
     filter: none !important;
-    transform: none !important;
-    translate: none !important;
+    translate: none;
     will-change: opacity;
     overflow: visible !important;
 }
@@ -981,7 +980,7 @@ html.intro-already-seen .site-preloader {
 .reveal,
 .reveal-item,
 .skill-pill.reveal-pill {
-    transition: opacity 700ms cubic-bezier(0.16, 1, 0.3, 1) !important;
+    transition: opacity 700ms cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 :where(.about-narrative, .about-paragraphs, .about-lead, .about-paragraphs p,
@@ -1011,4 +1010,44 @@ html.intro-already-seen .site-preloader {
     line-height: 1.3 !important;
     padding-block: 0.04em 0.1em;
     overflow: visible !important;
+}
+
+/* Restore richer entrance motion on desktop for visual components only.
+   Text-heavy wrappers stay transform-free to protect letter rendering. */
+@media (min-width: 901px) and (prefers-reduced-motion: no-preference) {
+    .hero-visual.reveal,
+    .about-highlights.reveal,
+    .skill-cluster.reveal-item,
+    .project-card.reveal-item,
+    .project-spotlight.reveal,
+    .contact-form.reveal-item {
+        opacity: 0;
+        transform: translate3d(0, 30px, 0) scale(.975) !important;
+        transition:
+            opacity 760ms cubic-bezier(.16, 1, .3, 1),
+            transform 760ms cubic-bezier(.16, 1, .3, 1) !important;
+    }
+
+    .hero-visual.reveal.is-visible,
+    .about-highlights.reveal.is-visible,
+    .skill-cluster.reveal-item.is-visible,
+    .project-card.reveal-item.is-visible,
+    .project-spotlight.reveal.is-visible,
+    .contact-form.reveal-item.is-visible {
+        opacity: 1;
+        transform: translate3d(0, 0, 0) scale(1) !important;
+    }
+}
+
+/* On mobile, keep all reveal motion opacity-only to protect text glyphs. */
+@media (max-width: 900px) {
+    .reveal,
+    .reveal.is-visible,
+    .reveal-item,
+    .reveal-item.is-visible,
+    .skill-pill.reveal-pill,
+    .skill-pill.reveal-pill.is-visible {
+        transform: none !important;
+        transition: opacity 700ms cubic-bezier(0.16, 1, 0.3, 1) !important;
+    }
 }
