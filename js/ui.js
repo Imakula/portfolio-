@@ -83,9 +83,8 @@
             toggleBtn.setAttribute("aria-label", `Current theme: ${themeObj.label}. Click to switch theme.`);
         }
 
-        if (global.AuroraCV && typeof global.AuroraCV.refreshTheme === "function") {
-            global.AuroraCV.refreshTheme();
-        }
+        // Do not reload the embedded PDF on every theme switch.
+        // Reassigning the PDF object can steal focus and jump the page to #cv.
     }
 
     function initThemeToggle() {
