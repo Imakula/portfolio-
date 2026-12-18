@@ -376,6 +376,12 @@
     }
 
     function bootstrap() {
+        // Always start a fresh page load at Home instead of restoring a prior scroll position.
+        if (global.history && "scrollRestoration" in global.history) {
+            global.history.scrollRestoration = "manual";
+        }
+        global.scrollTo({ top: 0, left: 0, behavior: "auto" });
+
         const config = getConfig();
         hydrateSimpleBindings(config);
         renderAboutSection(config);
